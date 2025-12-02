@@ -1,0 +1,233 @@
+    #ice-rain-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        overflow: hidden;
+        z-index: -1; /* очень важно: отправляем на задний план */
+    }
+
+    .ice {
+        position: absolute;
+        width: 40px;
+        user-select: none;
+        animation: fall linear forwards;
+    }
+
+    @keyframes fall {
+        from { transform: translateY(-150px) rotate(var(--rot)); }
+        to   { transform: translateY(110vh) rotate(calc(var(--rot) + 360deg)); }
+    }
+* {
+    margin: 0;
+    padding: 0;
+}
+main {
+    display: flex;
+}
+.product {
+    width: 50%;
+}
+.product img {
+    width: 50%;
+    height: 100%;
+    position: absolute;
+}
+h1 {
+    padding-top: 10px;
+    font-size: 68px;
+    color: #263E1A;
+    font-family: nauryzredkeds;
+    text-shadow:  2px 2px 4px #15220f;
+    animation: honetext 3s infinite;
+    font-weight: 900;
+    text-align: center;
+    /* margin-right: 15%; */
+}
+p {
+    padding: 20px;
+    font-size: 20px;
+    font-family: Rubik;
+    color: #263E1A;
+    margin: 90px 0;
+    text-align: center;
+    animation: ponetext 3s infinite;
+    /* margin-right: 5%; */
+    margin-bottom: 10%;
+}
+@keyframes honetext {
+    0% {
+        transform: translateY(5);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+    100% {
+        transform: translateY(5);
+    }
+}
+@keyframes ponetext {
+    0% {
+        transform: translateY(-5);
+    }
+    50% {
+        transform: translateY(5px);
+    }
+    100% {
+        transform: translateY(5);
+    }
+}
+.pic img {
+    position: absolute;
+    width: 9%;
+    height: 25%;
+    left: 71%;
+    bottom: 10%;
+    animation: honetext 3s infinite;
+}
+.htwo {
+    /* padding-top: 10px; */
+    font-size: 68px;
+    color: #263E1A;
+    font-family: nauryzredkeds;
+    text-shadow:  2px 2px 4px #15220f;
+    animation: honetext 3s infinite;
+    font-weight: 900;
+    text-align: center center;
+    position: absolute;
+    top: 105%;
+    left: 12%;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    background-color: #15220fa8;
+    padding: 50px;
+    margin-top: 20%;
+}
+.box, .box2, .box3, .box4 {
+    width: 400px;
+    height: 400px;
+    background-position: center center;
+    background-size: cover;
+    margin: 20px;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+.box {
+    background-image: url("4.png");
+}
+.box2 {
+    background-image: url("5.png");
+}
+.box3 {
+    background-image:  url("6.png");
+}
+.box4 {
+    background-image:  url("7.png");
+}
+.box:hover, .box2:hover, .box3:hover, .box4:hover {
+  transform: translateY(-5px);
+}
+.gr-box1 {
+    grid-column: 1;
+    grid-row: 1;
+    background-color: #263E1A;
+    padding: 5px;
+    color: white;
+    font-family: Rubik;
+    font-size: 28px;
+    text-align: center;
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+}
+.gr-box2 {
+    grid-column: 2;
+    grid-row: 1 / span2;
+    background-image: url(4.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+.gr-box3 {
+    grid-column: 1;
+    grid-row: 2;
+    background-color: #263E1A;
+    color: white;
+    text-align: center;
+    line-height: 1.6;
+    font-size: 28px;
+    font-family: Rubik;
+    border-radius: 10px;
+    height: 102%;
+    width: 101.5%;
+    margin-top: 5px;
+    /* padding: 5px; */
+}
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    width: 99.2%;
+    height: 520px;
+    border-radius: 10px;
+    padding: 5px;
+}
+.hero {
+position: fixed;
+left: 10px;
+top: 10px;
+width: 50%;
+backdrop-filter: blur(15px);
+background: rgba(255, 255, 255, 0.15);
+display: flex;
+justify-content: center;
+gap: 40px;
+padding: 15px 0;
+z-index: 1000;
+border-radius: 10px ;
+transition: transform 0.3s ease;
+}
+.hero a {
+text-decoration: none;
+color: #ffffff;
+font-size: 18px;
+font-weight: 600;
+font-family:nauryzredkeds;
+transition: color 0.3s ease;  
+}
+.hero a:hover {
+    color: #487136;
+    /* transform: translateY(-5px); */
+    
+}
+/* .footer-h1, .footer-p {
+    position: absolute;
+} */
+.footer-h1 {
+    font-size: 50px;
+    margin-left: 5%;
+    position: absolute;
+}
+.footer-p {
+    top: 300%;
+    left: 35%;
+    position: absolute;
+}
+.footer-p1 {
+    position: absolute;
+    left: 10%;
+}
+.f-icon {
+    background-image: url(facebook.png);
+    width: 100px;
+    height: 100px;
+    position: absolute;
+}
+footer {
+}
